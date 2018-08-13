@@ -40,3 +40,7 @@ Values
     trust, honesty, clarity, openness
 
 Company culture
+Resources:
+
+    https://ctb.ku.edu/en/table-of-contents/structure/strategic-planning/vision-mission-statements/main
+    http://www.jeffersonawards.org/wp-content/uploads/2016/10/Mission-Statement-Exercise.pdf
